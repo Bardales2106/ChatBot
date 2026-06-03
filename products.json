@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop Pro 16",
+        "price": 1299.99,
+        "category": "Computadoras",
+        "description": "Potente laptop para profesionales con procesador de última generación.",
+        "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+        "id": 2,
+        "name": "Smartphone X10",
+        "price": 899.99,
+        "category": "Celulares",
+        "description": "Cámara de 108MP y pantalla OLED de 120Hz.",
+        "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+        "id": 3,
+        "name": "Auriculares Noise-Cancel",
+        "price": 249.99,
+        "category": "Audio",
+        "description": "Cancelación de ruido activa y batería de 40 horas.",
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+        "id": 4,
+        "name": "Reloj Inteligente S3",
+        "price": 199.99,
+        "category": "Wearables",
+        "description": "Seguimiento de salud y notificaciones inteligentes.",
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+        "id": 5,
+        "name": "Monitor Gaming 27\"",
+        "price": 349.99,
+        "category": "Computadoras",
+        "description": "Resolución 4K y tiempo de respuesta de 1ms.",
+        "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+        "id": 6,
+        "name": "Teclado Mecánico RGB",
+        "price": 129.99,
+        "category": "Accesorios",
+        "description": "Switches mecánicos y retroiluminación personalizable.",
+        "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=500&q=60"
+    }
+]
